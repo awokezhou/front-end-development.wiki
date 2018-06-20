@@ -1,4 +1,4 @@
-#Javascript函数表达式和闭包
+# Javascript函数表达式和闭包
 在Javascript中定义函数有两种方式，一种是函数声明，另一种就是函数表达式。函数声明如下
 ```js
 function getSysTime(arg0, arg1) {
